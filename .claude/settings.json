@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "command": "bash \"$CLAUDE_PROJECT_DIR/.claude/hooks/dev-framework.sh\"",
+            "type": "command"
+          }
+        ]
+      }
+    ]
+  }
+}
